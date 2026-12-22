@@ -5,7 +5,41 @@
   <text x="58" y="49" text-anchor="middle" fill="#08090C" font-family="'Segoe UI', 'Inter', system-ui, sans-serif" font-size="30" font-weight="800">03</text>
 
   <!-- Title & Subtitle -->
-  <text x="134" y="48" fill="#F0EFEA" font-family="'Segoe UI', 'Inter', system-ui, sans-serif" font-size="40" font-weight="800" letter-spacing="3">ARSENAL</text>
+  <g transform="translate(134.00,15.00) scale(0.16889)" fill="#F0EFEA">
+    <path d="M89,0l61,0l22,56l13,32l16,39l18,44l18,46l2,5l0,3l-61,0l-5-12l-16-41l-17-43L128,99L113,61L101,30L91,6Z"/>
+    <path d="M82,2l2,0l9,30l5,13l7,20l5,12l1,7L96,124l-8,20L76,175l-7,19L57,224l-1,1L1,225l-1-2l13-36l8-21l7-20l6-16L53,79L63,53l7-20l8-20Z"/>
+    <path d="M103,144l38,0l6,14l11,29l0,3l-69,0l-1-3l14-41Z"/>
+  </g>
+  <g transform="translate(180.86,15.00) scale(0.19588)" fill="#F0EFEA">
+    <path d="M1,0L129,0l10,9l8,7l20,18l0,55l-1,12l-5,4l-5-1L143,93L133,83l-7-8l-7-7l-4-7l-1-13l-7-6L45,41l0-2l-4-2L31,28l-8-7L11,10L1,1Z"/>
+    <path d="M0,4L5,9l9,10l5,4L35,39l3,2l0,2l4,2l7,7l0,142L1,194l-1-1Z"/>
+    <path d="M114,63l2,3l3,5l7,9l0,2l4,2l7,8l13,10l6,3l-1,3l-19,7l-6,1l7,9l12,13l9,11l11,12l9,11l10,11l6,7l0,3l-64,1l-14-17l-13-16L92,147L81,134L70,120l-4-5l0-31l44-1l3-2Z"/>
+  </g>
+  <g transform="translate(225.36,15.00) scale(0.16814)" fill="#F0EFEA">
+    <path d="M17,1L182,1l0,46l-1,1L68,48l-1,1L66,68L55,62l-4-2l0-2l-5-1L23,44L1,32l2-6L16,2Z"/>
+    <path d="M0,37l5,2L33,55l9,5L62,71L85,82l44,22l17,8l23,11l13,6l1,61l-6-2l-15-10l-25-15l-11-7l-21-10L82,135L55,122l-20-9l-15-7L3,97L1,68Z"/>
+    <path d="M118,157l10,5l17,11l14,9l13,8l9,6l-2,5l-11,18l-5,7L1,226l-1-2l0-45l1-1l116-1Z"/>
+  </g>
+  <g transform="translate(262.63,15.00) scale(0.19588)" fill="#F0EFEA">
+    <path d="M1,1L142,1l0,40L2,41L1,40L0,2Z"/>
+    <path d="M2,46l48,0l0,29L2,75L1,58L1,47Z"/>
+    <path d="M2,80l120,0l0,33L2,113Z"/>
+    <path d="M2,118l49,0l1,32l1,1l91,1l0,41L2,193Z"/>
+  </g>
+  <g transform="translate(297.34,15.00) scale(0.16814)" fill="#F0EFEA">
+    <path d="M149,1l58,0l1,3l0,176l-2,0l-7-11l-13-19l-11-16l-13-19l-7-10l-5-7l-1-54Z"/>
+    <path d="M6,2L75,2l34,51l29,43l10,15l21,31l8,12l15,22l11,16l6,12l2,15l1,7l-62,0l-7-12l-11-17L96,140L86,124L75,107L67,95L56,79L47,66L32,44L24,32L13,16L5,4Z"/>
+    <path d="M1,7l4,5l8,14L28,49L50,82l8,11l1,1l1,104l0,27l-1,1L1,226Z"/>
+  </g>
+  <g transform="translate(339.65,15.00) scale(0.16889)" fill="#F0EFEA">
+    <path d="M89,0l61,0l22,56l13,32l16,39l18,44l18,46l2,5l0,3l-61,0l-5-12l-16-41l-17-43L128,99L113,61L101,30L91,6Z"/>
+    <path d="M82,2l2,0l9,30l5,13l7,20l5,12l1,7L96,124l-8,20L76,175l-7,19L57,224l-1,1L1,225l-1-2l13-36l8-21l7-20l6-16L53,79L63,53l7-20l8-20Z"/>
+    <path d="M103,144l38,0l6,14l11,29l0,3l-69,0l-1-3l14-41Z"/>
+  </g>
+  <g transform="translate(386.52,15.00) scale(0.16814)" fill="#F0EFEA">
+    <path d="M1,1L55,1l2,89l0,80l-6,7l-8,7l-8,9l-8,7L10,217l-2,0l-2,4l-3,3l-2,0Z"/>
+    <path d="M63,175l131,0l1,1l0,50L10,226l6-7l13-13l8-7l12-12l8-7Z"/>
+  </g>
   <text x="134" y="72" fill="#CBD5E1" font-family="'Cascadia Code', 'Consolas', monospace" font-size="11.5" font-weight="600" letter-spacing="2.2">STACK / SYSTEMS / TOOLING</text>
 
   <!-- 6 slanted parallel bars -->
