@@ -2,7 +2,7 @@
   <defs>
     <linearGradient id="obsidian" x1="0" y1="0" x2="1200" y2="320" gradientUnits="userSpaceOnUse">
       <stop offset="0%" stop-color="#060709"/>
-      <stop offset="60%" stop-color="#0A0C11"/>
+      <stop offset="50%" stop-color="#090B10"/>
       <stop offset="100%" stop-color="#060709"/>
     </linearGradient>
     <linearGradient id="prism" x1="0" y1="0" x2="1200" y2="0" gradientUnits="userSpaceOnUse">
@@ -22,13 +22,10 @@
 
   <g clip-path="url(#frameClip)">
     <rect width="1200" height="320" fill="url(#obsidian)"/>
-
-    <!-- Subtle forged-carbon chamfered facets -->
-    <polygon points="0,0 320,0 180,150 0,105" fill="#0B0E14" fill-opacity="0.85"/>
-    <polygon points="860,0 1200,0 1200,175 990,130" fill="#0D1017" fill-opacity="0.85"/>
-    <polygon points="620,320 980,220 1200,320" fill="#0B0E14" fill-opacity="0.8"/>
-    <line x1="320" y1="0" x2="180" y2="150" stroke="#FFFFFF" stroke-opacity="0.04" stroke-width="1"/>
-    <line x1="860" y1="0" x2="990" y2="130" stroke="#FFFFFF" stroke-opacity="0.04" stroke-width="1"/>
+    <!-- Traced Monochrome Geometric Tech Background -->
+  <g transform="scale(0.55249,0.44199)" fill="#181F2C" fill-opacity="0.72">
+    <path d="M0,0L2172,0l0,724L0,724Z"/>
+  </g>
 
     <!-- Hairline prism top accent -->
     <rect x="0" y="0" width="1200" height="2" fill="url(#prism)"/>
@@ -39,53 +36,48 @@
     <text x="1152" y="44" text-anchor="end" fill="#64748B" font-family="'Cascadia Code', 'Consolas', monospace" font-size="11.5" letter-spacing="1.2">19.0760° N · 72.8777° E  //  NAVI MUMBAI, IN</text>
     <line x1="48" y1="64" x2="1152" y2="64" stroke="#FFFFFF" stroke-opacity="0.07" stroke-width="1"/>
 
-    <!-- Folded-Ribbon N Monogram -->
-  <polygon points="48.0,89.2 66.9,108.0 66.9,203.6 48.0,203.6" fill="#F4F6FA"/>
-  <polygon points="51.1,86.0 85.8,86.0 119.4,134.3 119.4,152.2 104.7,152.2 68.0,104.9" fill="#F4F6FA"/>
-  <polygon points="71.1,136.4 84.8,136.4 121.5,184.7 105.8,203.6 71.1,154.2" fill="#F4F6FA"/>
-  <polygon points="123.6,108.0 142.5,108.0 142.5,200.4 123.6,181.6" fill="#F4F6FA"/>
-  <polygon points="123.6,86.0 142.5,86.0 142.5,104.9 123.6,104.9" fill="#F4F6FA"/>
+    <!-- Traced N Monogram -->
+  <g transform="translate(52.00,92.00) scale(0.36667)" fill="#F4F6FA">
+    <path d="M5,0L82,0L96,19l13,18l10,14l13,18l12,17l13,18l10,14l3,4l0,40l-26,0l-10-13l-14-20l-10-14L98,98L88,84L76,67L67,55L49,55L38,42l-7-9L17,16L6,3Z"/>
+    <path d="M189,0l46,0l0,50l-40,0l-7-1Z"/>
+    <path d="M1,1L6,6L17,19L28,33l7,8L47,56l0,243L1,299Z"/>
+    <path d="M189,53l46,0l0,243l-5-5l-12-14l-8-10l-11-13l-9-11l-1-1Z"/>
+    <path d="M66,133l22,0l14,19l14,20l13,18l12,17l13,18l12,17l1,1l21,1l8,9l11,14l12,14l14,17l0,1l-80,0l-12-17l-13-18l-12-17l-13-18L93,215L67,179l-1-2Z"/>
+  </g>
 
-    <!-- Vertical divider between monogram and wordmark -->
-    <line x1="164" y1="88" x2="164" y2="206" stroke="#FFFFFF" stroke-opacity="0.1" stroke-width="1"/>
+    <!-- Vertical divider -->
+    <line x1="160.5" y1="90" x2="160.5" y2="206" stroke="#FFFFFF" stroke-opacity="0.12" stroke-width="1"/>
 
-    <!-- Folded-Ribbon Stencil Wordmark: NOMAD LABS -->
-  <polygon points="186.0,94.5 197.5,105.9 197.5,151.0 186.0,151.0" fill="#F4F6FA"/>
-  <polygon points="188.5,92.0 200.8,92.0 218.8,119.9 218.8,129.7 211.4,129.7 197.5,103.5" fill="#F4F6FA"/>
-  <polygon points="199.1,113.3 206.5,113.3 220.4,139.6 220.4,139.6 229.5,151.0 217.2,151.0 199.1,123.2" fill="#F4F6FA"/>
-  <polygon points="220.4,105.9 231.9,105.9 231.9,148.6 220.4,137.1" fill="#F4F6FA"/>
-  <polygon points="220.4,92.0 231.9,92.0 231.9,103.5 220.4,103.5" fill="#F4F6FA"/>
-  <polygon points="251.6,92.0 272.9,92.0 284.4,103.5 272.9,103.5 251.6,103.5 240.1,103.5" fill="#F4F6FA"/>
-  <polygon points="240.1,105.9 251.6,105.9 251.6,137.1 240.1,137.1" fill="#F4F6FA"/>
-  <polygon points="272.9,105.9 284.4,105.9 284.4,137.1 272.9,137.1" fill="#F4F6FA"/>
-  <polygon points="240.1,139.6 251.6,139.6 272.9,139.6 284.4,139.6 272.9,151.0 251.6,151.0" fill="#F4F6FA"/>
-  <polygon points="292.6,94.5 304.1,105.9 304.1,151.0 292.6,151.0" fill="#F4F6FA"/>
-  <polygon points="295.1,92.0 307.4,92.0 320.5,116.6 320.5,131.4 304.1,103.5" fill="#F4F6FA"/>
-  <polygon points="320.5,116.6 333.6,92.0 345.9,92.0 336.9,103.5 320.5,131.4" fill="#F4F6FA"/>
-  <polygon points="336.9,105.9 348.4,94.5 348.4,151.0 336.9,151.0" fill="#F4F6FA"/>
-  <polygon points="369.7,92.0 389.4,92.0 389.4,103.5 369.7,103.5" fill="#F4F6FA"/>
-  <polygon points="356.6,105.1 368.0,93.6 368.0,151.0 356.6,151.0" fill="#F4F6FA"/>
-  <polygon points="391.0,93.6 402.5,105.1 402.5,151.0 391.0,151.0" fill="#F4F6FA"/>
-  <polygon points="370.5,119.9 388.5,119.9 388.5,130.5 370.5,130.5" fill="#F4F6FA"/>
-  <polygon points="410.7,92.0 442.7,92.0 455.0,104.3 455.0,138.7 442.7,151.0 410.7,151.0 410.7,139.6 438.6,139.6 443.5,134.6 443.5,108.4 438.6,103.5 410.7,103.5" fill="#F4F6FA"/>
-  <polygon points="410.7,105.9 422.2,105.9 422.2,137.1 410.7,137.1" fill="#F4F6FA"/>
-  <polygon points="484.5,92.0 496.0,92.0 496.0,137.1 484.5,148.6" fill="#F4F6FA"/>
-  <polygon points="486.9,151.0 498.4,139.6 522.2,139.6 522.2,151.0" fill="#F4F6FA"/>
-  <polygon points="543.5,92.0 563.2,92.0 563.2,103.5 543.5,103.5" fill="#F4F6FA"/>
-  <polygon points="530.4,105.1 541.9,93.6 541.9,151.0 530.4,151.0" fill="#F4F6FA"/>
-  <polygon points="564.8,93.6 576.3,105.1 576.3,151.0 564.8,151.0" fill="#F4F6FA"/>
-  <polygon points="544.3,119.9 562.4,119.9 562.4,130.5 544.3,130.5" fill="#F4F6FA"/>
-  <polygon points="584.5,92.0 596.0,92.0 596.0,151.0 584.5,151.0" fill="#F4F6FA"/>
-  <polygon points="598.5,92.0 616.5,92.0 625.5,101.0 625.5,115.0 618.1,120.7 598.5,120.7 598.5,110.0 614.0,110.0 614.0,102.7 598.5,102.7" fill="#F4F6FA"/>
-  <polygon points="598.5,123.2 618.1,123.2 627.2,130.5 627.2,142.0 618.1,151.0 598.5,151.0 598.5,140.4 615.7,140.4 615.7,133.0 598.5,133.0" fill="#F4F6FA"/>
-  <polygon points="645.2,92.0 676.4,92.0 676.4,103.5 646.8,103.5 637.0,93.6" fill="#F4F6FA"/>
-  <polygon points="635.4,96.1 645.2,105.9 678.0,126.4 678.0,137.1 668.2,127.3 635.4,106.8" fill="#F4F6FA"/>
-  <polygon points="635.4,139.6 666.5,139.6 676.4,149.4 666.5,151.0 635.4,151.0" fill="#F4F6FA"/>
-  <polygon points="666.5,128.1 678.0,139.6 678.0,146.9 666.5,135.5" fill="#F4F6FA"/>
+    <!-- Traced NOMAD LABS Stencil Logo -->
+  <g transform="translate(182.53,96.00) scale(0.23009)" fill="#F4F6FA">
+    <path d="M149,1l58,0l1,3l0,176l-2,0l-7-11l-13-19l-11-16l-13-19l-7-10l-5-7l-1-54Z"/>
+    <path d="M248,1L388,1l34,34l1,2l0,148l-15,15l-6-4l-7-7l-8-7l-15-14l-4-3l-1-66l0-45l-4-3l-72,0l-7,4l-5-1l-16-8L240,34l-10-6l4-7l7-10Z"/>
+    <path d="M644,1l30,0l1,44l0,181l-56,0l-1-7l0-126l-6,3l-9,8l-4-2l-7-7l-8-7l-10-9l6-9l10-12l10-13l14-17l9-11L634,4l1-2Z"/>
+    <path d="M766,1l62,0l7,19l14,36l20,52l18,47l25,65l1,6l-59,0l-19-51l-19-49L804,95L791,62L776,23L770,9l-4-6Z"/>
+    <path d="M912,1l154,0l9,8l13,10l13,11l8,6l0,150l-19,19l-2,0l-2,4l-12,12l-2,0l-2,4l-1,1l-143,0l-2-10l-6-64l-6-99L910,8l2,0l15,15l11,9l12,11l11,9l7,7l2,1l1,20l2,93l1,4l70,1l0-2l6-5l0-116l-7-6l-78-1l-10-9l-8-6L932,20l-11-9l-9-8Z"/>
+    <path d="M1208,1l54,0l2,89l0,80l-6,7l-8,7l-8,9l-8,7l-17,17l-2,0l-2,4l-3,3l-2,0Z"/>
+    <path d="M1504,1l61,0l22,56l13,32l16,39l18,44l18,46l2,5l0,3l-61,0l-5-12l-16-41l-17-43l-12-30l-15-38l-12-31L1506,7Z"/>
+    <path d="M1666,1l163,0l12,13l15,16l5,6l-1,55l-2,0l-2,4l-10,10l-4,5l2,4l15,14l5,4l0,63l-8,8l-7,8l-13,13l-1,2l-167,0l0-87l55,0l1,14l0,25l84-1l2-2l0-35l-5-5l-137-1l0-39l2-1l134-1l3-3l0-38l-3-3l-135-1l-2-2l-1-24Z"/>
+    <path d="M1898,1l165,0l0,46l-1,1l-113,0l-1,1l-1,19l-11-6l-4-2l0-2l-5-1l-23-13l-22-12l2-6l13-24Z"/>
+    <path d="M6,2L75,2l34,51l29,43l10,15l21,31l8,12l15,22l11,16l6,12l2,15l1,7l-62,0l-7-12l-11-17L96,140L86,124L75,107L67,95L56,79L47,66L32,44L24,32L13,16L5,4Z"/>
+    <path d="M441,2l56,0l12,14l9,10l9,11l13,14l7,8l11,12l7,8l2,4l4-1l17,16l10,9l13,13l-2,4l-9,11l-12,14l-7,8l-7-6l-15-15l-7-8l-25-25l-7-8L507,80L496,67l-9-11L475,43l-9-11l-9-10l-8-10l-5-5Z"/>
+    <path d="M761,3l2,0l5,12l5,18l9,26l9,25l-1,9l-17,48l-17,47l-12,34l-2,4l-57,0l3-12l16-47l7-21l13-37l10-28l12-34l13-36Z"/>
+    <path d="M1497,3l2,0l9,30l5,13l7,20l5,12l1,7l-15,40l-8,20l-12,31l-7,19l-12,30l-1,1l-55,0l-1-2l13-36l8-21l7-20l6-16l19-51l10-26l7-20l8-20Z"/>
+    <path d="M436,5l4,4l27,33l22,26l5,6l0,152l-57,0l-1-1Z"/>
+    <path d="M1,7l4,5l8,14L28,49L50,82l8,11l1,1l1,104l0,27l-1,1L1,226Z"/>
+    <path d="M226,34l16,8l19,10l21,12l1,109l3,3l78,0l1-1l5,0l10,9l11,9l12,10l-2,5l-11,15l-2,3l-131,0l-32-32L224,61l0-25l2,0Z"/>
+    <path d="M1881,37l5,2l28,16l9,5l20,11l23,11l44,22l17,8l23,11l13,6l1,61l-6-2l-15-10l-25-15l-11-7l-21-10l-23-11l-27-13l-20-9l-15-7l-17-9l-2-29Z"/>
+    <path d="M1667,53l55,0l1,19l0,18l-55,0l-1-24Z"/>
+    <path d="M521,105l4,2l53,53l-21,28l-2,0l-9-11l-11-13l-11-14l-12-15l-7-10l-1-5l3-3l2,0l0-2l8-6Z"/>
+    <path d="M784,145l35,0l11,29l5,13l0,4l-65,0l1-7l12-36Z"/>
+    <path d="M1518,145l38,0l6,14l11,29l0,3l-69,0l-1-3l14-41Z"/>
+    <path d="M1999,157l10,5l17,11l14,9l13,8l9,6l-2,5l-11,18l-5,7l-162,0l-1-2l0-45l1-1l116-1Z"/>
+    <path d="M1270,175l131,0l1,1l0,50l-185,0l6-7l13-13l8-7l12-12l8-7Z"/>
+  </g>
 
     <!-- Taglines -->
-    <text x="186" y="182" fill="#E2E8F0" font-family="'Segoe UI', 'Inter', system-ui, sans-serif" font-size="19" font-weight="600" letter-spacing="0.3">Crafting digital tools that don't exist yet.</text>
-    <text x="186" y="208" fill="#94A3B8" font-family="'Segoe UI', 'Inter', system-ui, sans-serif" font-size="14" font-weight="400">Not here to follow interfaces. Here to invent them.</text>
+    <text x="182.5" y="178" fill="#E2E8F0" font-family="'Segoe UI', 'Inter', system-ui, sans-serif" font-size="19" font-weight="600" letter-spacing="0.3">Crafting digital tools that don't exist yet.</text>
+    <text x="182.5" y="204" fill="#94A3B8" font-family="'Segoe UI', 'Inter', system-ui, sans-serif" font-size="14" font-weight="400">Not here to follow interfaces. Here to invent them.</text>
 
     <!-- Bottom divider & metadata -->
     <line x1="48" y1="252" x2="1152" y2="252" stroke="#FFFFFF" stroke-opacity="0.07" stroke-width="1"/>
