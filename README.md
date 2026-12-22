@@ -1,7 +1,7 @@
 <div align="center">
 
 <a href="https://nomad1331.vercel.app">
-  <img src="./assets/hero.svg" alt="NOMAD.OS // NOMAD1331 — Crafting digital tools that don't exist yet." width="100%" />
+  <img src="./assets/hero.svg" alt="NOMAD LABS — Crafting digital tools that don't exist yet." width="100%" />
 </a>
 
 <br /><br />
@@ -22,11 +22,13 @@
 
 <br /><br />
 
-<img src="./assets/focus.svg" alt="Core Tracks — Indie Android Products, AI Safety & Forensics, Systems 3D & Verification" width="100%" />
+**Indie Android Products:** [**CyberDeck Launcher**](https://play.google.com/store/apps/details?id=com.nomadlabs.cyberdecklauncher) ([Gumroad](https://nomad1331.gumroad.com/l/cyberdeck-launcher)) &nbsp;·&nbsp; [**Memory Sequence Launcher**](https://play.google.com/store/apps/details?id=com.nomadlabs.memorysequencelauncher)
+
+<br />
+
+<img src="./assets/section-builds.svg" alt="01 // SELECTED BUILDS" width="100%" />
 
 </div>
-
-### Selected Builds
 
 | Build | Track | What It Does |
 | :--- | :--- | :--- |
@@ -44,15 +46,7 @@
 
 <br />
 
-<img src="./assets/arsenal.svg" alt="Tech Arsenal — Android, Frontend, Backend, AI/ML, Systems/C++20, Security/DFIR" width="100%" />
-
-<br /><br />
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Nomad1331/Nomad1331/output/github-snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Nomad1331/Nomad1331/output/github-snake-dark.svg" />
-  <img alt="GitHub Contribution Snake" src="https://raw.githubusercontent.com/Nomad1331/Nomad1331/output/github-snake-dark.svg" width="100%" />
-</picture>
+<img src="./assets/section-arsenal.svg" alt="02 // ARSENAL" width="100%" />
 
 <br /><br />
 
