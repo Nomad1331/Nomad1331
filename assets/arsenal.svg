@@ -1,0 +1,75 @@
+<svg width="1200" height="260" viewBox="0 0 1200 260" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1200" y2="260" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#060709"/>
+      <stop offset="100%" stop-color="#0A0D13"/>
+    </linearGradient>
+    <linearGradient id="prism" x1="0" y1="0" x2="1200" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#8B5CF6"/>
+      <stop offset="100%" stop-color="#38BDF8"/>
+    </linearGradient>
+  </defs>
+
+  <rect x="1" y="1" width="1198" height="258" rx="14" fill="url(#bg)" stroke="#1E2430" stroke-width="1.2"/>
+
+  <!-- Section Header -->
+  <text x="28" y="32" fill="#38BDF8" font-family="'Cascadia Code', 'Consolas', monospace" font-size="11.5" font-weight="700" letter-spacing="1.8">02 // TECH_ARSENAL</text>
+  <text x="1172" y="32" text-anchor="end" fill="#64748B" font-family="'Cascadia Code', 'Consolas', monospace" font-size="11" letter-spacing="1.4">6 DOMAINS  ·  PRODUCTION STACK</text>
+  <line x1="28" y1="44" x2="1172" y2="44" stroke="#FFFFFF" stroke-opacity="0.06" stroke-width="1"/>
+
+  <!-- Row 1 -->
+  <!-- Android -->
+  <g transform="translate(28, 58)">
+    <rect x="0" y="0" width="368" height="84" rx="9" fill="#0D1017" stroke="#1E2430" stroke-width="1"/>
+    <rect x="0" y="14" width="3" height="56" rx="1.5" fill="#8B5CF6"/>
+    <text x="18" y="30" fill="#A78BFA" font-family="'Cascadia Code', 'Consolas', monospace" font-size="11.5" font-weight="700" letter-spacing="1.4">ANDROID</text>
+    <text x="18" y="54" fill="#E2E8F0" font-family="'Segoe UI', 'Inter', system-ui, sans-serif" font-size="13" font-weight="500">Kotlin · Jetpack Compose · AOSP APIs</text>
+    <text x="18" y="72" fill="#64748B" font-family="'Cascadia Code', 'Consolas', monospace" font-size="10.5">Launcher2/3 · SystemUI · Gradle</text>
+  </g>
+
+  <!-- Frontend -->
+  <g transform="translate(416, 58)">
+    <rect x="0" y="0" width="368" height="84" rx="9" fill="#0D1017" stroke="#1E2430" stroke-width="1"/>
+    <rect x="0" y="14" width="3" height="56" rx="1.5" fill="#6366F1"/>
+    <text x="18" y="30" fill="#818CF8" font-family="'Cascadia Code', 'Consolas', monospace" font-size="11.5" font-weight="700" letter-spacing="1.4">FRONTEND</text>
+    <text x="18" y="54" fill="#E2E8F0" font-family="'Segoe UI', 'Inter', system-ui, sans-serif" font-size="13" font-weight="500">React · TypeScript · Tailwind CSS</text>
+    <text x="18" y="72" fill="#64748B" font-family="'Cascadia Code', 'Consolas', monospace" font-size="10.5">Three.js · WebGL · Vite</text>
+  </g>
+
+  <!-- Backend -->
+  <g transform="translate(804, 58)">
+    <rect x="0" y="0" width="368" height="84" rx="9" fill="#0D1017" stroke="#1E2430" stroke-width="1"/>
+    <rect x="0" y="14" width="3" height="56" rx="1.5" fill="#38BDF8"/>
+    <text x="18" y="30" fill="#38BDF8" font-family="'Cascadia Code', 'Consolas', monospace" font-size="11.5" font-weight="700" letter-spacing="1.4">BACKEND</text>
+    <text x="18" y="54" fill="#E2E8F0" font-family="'Segoe UI', 'Inter', system-ui, sans-serif" font-size="13" font-weight="500">Python · FastAPI · Node.js</text>
+    <text x="18" y="72" fill="#64748B" font-family="'Cascadia Code', 'Consolas', monospace" font-size="10.5">PostgreSQL · Docker · GitHub Actions</text>
+  </g>
+
+  <!-- Row 2 -->
+  <!-- AI / ML -->
+  <g transform="translate(28, 156)">
+    <rect x="0" y="0" width="368" height="84" rx="9" fill="#0D1017" stroke="#1E2430" stroke-width="1"/>
+    <rect x="0" y="14" width="3" height="56" rx="1.5" fill="#8B5CF6"/>
+    <text x="18" y="30" fill="#A78BFA" font-family="'Cascadia Code', 'Consolas', monospace" font-size="11.5" font-weight="700" letter-spacing="1.4">AI / ML</text>
+    <text x="18" y="54" fill="#E2E8F0" font-family="'Segoe UI', 'Inter', system-ui, sans-serif" font-size="13" font-weight="500">PyTorch · Whisper + LoRA · Qiskit</text>
+    <text x="18" y="72" fill="#64748B" font-family="'Cascadia Code', 'Consolas', monospace" font-size="10.5">Agentic Workflows · LLM Guardrails</text>
+  </g>
+
+  <!-- Systems / C++20 -->
+  <g transform="translate(416, 156)">
+    <rect x="0" y="0" width="368" height="84" rx="9" fill="#0D1017" stroke="#1E2430" stroke-width="1"/>
+    <rect x="0" y="14" width="3" height="56" rx="1.5" fill="#6366F1"/>
+    <text x="18" y="30" fill="#818CF8" font-family="'Cascadia Code', 'Consolas', monospace" font-size="11.5" font-weight="700" letter-spacing="1.4">SYSTEMS / C++20</text>
+    <text x="18" y="54" fill="#E2E8F0" font-family="'Segoe UI', 'Inter', system-ui, sans-serif" font-size="13" font-weight="500">C++20 · Lock-Free · Low-Latency</text>
+    <text x="18" y="72" fill="#64748B" font-family="'Cascadia Code', 'Consolas', monospace" font-size="10.5">CMake · Linux · MNA Solvers</text>
+  </g>
+
+  <!-- Security / DFIR -->
+  <g transform="translate(804, 156)">
+    <rect x="0" y="0" width="368" height="84" rx="9" fill="#0D1017" stroke="#1E2430" stroke-width="1"/>
+    <rect x="0" y="14" width="3" height="56" rx="1.5" fill="#38BDF8"/>
+    <text x="18" y="30" fill="#38BDF8" font-family="'Cascadia Code', 'Consolas', monospace" font-size="11.5" font-weight="700" letter-spacing="1.4">SECURITY / DFIR</text>
+    <text x="18" y="54" fill="#E2E8F0" font-family="'Segoe UI', 'Inter', system-ui, sans-serif" font-size="13" font-weight="500">Android Malware DFIR · JADX · ADB</text>
+    <text x="18" y="72" fill="#64748B" font-family="'Cascadia Code', 'Consolas', monospace" font-size="10.5">Static Analysis · Regex Verification</text>
+  </g>
+</svg>

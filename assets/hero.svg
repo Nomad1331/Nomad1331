@@ -1,0 +1,125 @@
+<svg width="1200" height="320" viewBox="0 0 1200 320" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <!-- Obsidian base gradient -->
+    <linearGradient id="obsidianBg" x1="0" y1="0" x2="1200" y2="320" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#060709"/>
+      <stop offset="50%" stop-color="#0B0E14"/>
+      <stop offset="100%" stop-color="#07090D"/>
+    </linearGradient>
+
+    <!-- Violet -> Cyan prism gradient -->
+    <linearGradient id="prism" x1="0" y1="0" x2="1200" y2="320" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#8B5CF6"/>
+      <stop offset="50%" stop-color="#6366F1"/>
+      <stop offset="100%" stop-color="#38BDF8"/>
+    </linearGradient>
+
+    <linearGradient id="prismSoft" x1="0" y1="0" x2="1200" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#8B5CF6" stop-opacity="0.55"/>
+      <stop offset="50%" stop-color="#38BDF8" stop-opacity="0.25"/>
+      <stop offset="100%" stop-color="#8B5CF6" stop-opacity="0.55"/>
+    </linearGradient>
+
+    <!-- Ambient prism glow -->
+    <radialGradient id="glowViolet" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(220 90) rotate(25) scale(420 220)">
+      <stop offset="0%" stop-color="#8B5CF6" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#8B5CF6" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowCyan" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(980 240) rotate(-15) scale(420 220)">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#38BDF8" stop-opacity="0"/>
+    </radialGradient>
+
+    <!-- Subtle carbon micro-grid -->
+    <pattern id="carbonGrid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M 24 0 L 0 0 0 24" fill="none" stroke="#FFFFFF" stroke-opacity="0.025" stroke-width="1"/>
+    </pattern>
+
+    <clipPath id="frameClip">
+      <rect x="1" y="1" width="1198" height="318" rx="14"/>
+    </clipPath>
+  </defs>
+
+  <!-- Outer clipped frame -->
+  <g clip-path="url(#frameClip)">
+    <rect width="1200" height="320" fill="url(#obsidianBg)"/>
+    <rect width="1200" height="320" fill="url(#carbonGrid)"/>
+
+    <!-- Shattered forged-carbon obsidian facets -->
+    <polygon points="0,0 260,0 140,145 0,95" fill="#0D1017" fill-opacity="0.85"/>
+    <polygon points="260,0 520,0 380,110 140,145" fill="#10141D" fill-opacity="0.65"/>
+    <polygon points="520,0 840,0 680,120 380,110" fill="#090B10" fill-opacity="0.8"/>
+    <polygon points="840,0 1200,0 1200,130 960,160 680,120" fill="#121620" fill-opacity="0.72"/>
+
+    <polygon points="0,95 140,145 210,245 0,320" fill="#080A0E" fill-opacity="0.9"/>
+    <polygon points="140,145 380,110 470,235 210,245" fill="#131822" fill-opacity="0.58"/>
+    <polygon points="380,110 680,120 740,255 470,235" fill="#0D1017" fill-opacity="0.78"/>
+    <polygon points="680,120 960,160 1010,275 740,255" fill="#151A24" fill-opacity="0.6"/>
+    <polygon points="960,160 1200,130 1200,320 1010,275" fill="#0C0F16" fill-opacity="0.86"/>
+
+    <polygon points="210,245 470,235 410,320 0,320" fill="#11151E" fill-opacity="0.7"/>
+    <polygon points="470,235 740,255 820,320 410,320" fill="#090B10" fill-opacity="0.88"/>
+    <polygon points="740,255 1010,275 1200,320 820,320" fill="#141923" fill-opacity="0.65"/>
+
+    <!-- Specular facet edges -->
+    <g stroke="#FFFFFF" stroke-opacity="0.045" stroke-width="1">
+      <line x1="260" y1="0" x2="140" y2="145"/>
+      <line x1="140" y1="145" x2="380" y2="110"/>
+      <line x1="380" y1="110" x2="680" y2="120"/>
+      <line x1="680" y1="120" x2="960" y2="160"/>
+      <line x1="960" y1="160" x2="1200" y2="130"/>
+      <line x1="140" y1="145" x2="210" y2="245"/>
+      <line x1="380" y1="110" x2="470" y2="235"/>
+      <line x1="680" y1="120" x2="740" y2="255"/>
+      <line x1="960" y1="160" x2="1010" y2="275"/>
+      <line x1="210" y1="245" x2="470" y2="235"/>
+      <line x1="470" y1="235" x2="740" y2="255"/>
+      <line x1="740" y1="255" x2="1010" y2="275"/>
+    </g>
+
+    <!-- Ambient prism glows -->
+    <rect width="1200" height="320" fill="url(#glowViolet)"/>
+    <rect width="1200" height="320" fill="url(#glowCyan)"/>
+
+    <!-- Top prism hairline accent -->
+    <rect x="0" y="0" width="1200" height="2" fill="url(#prism)"/>
+
+    <!-- Top telemetry row -->
+    <circle cx="52" cy="44" r="4" fill="#38BDF8"/>
+    <circle cx="52" cy="44" r="8" fill="#38BDF8" fill-opacity="0.18"/>
+    <text x="70" y="48" fill="#E2E8F0" font-family="'Segoe UI', 'Inter', system-ui, sans-serif" font-size="12" font-weight="600" letter-spacing="2.4">NOMAD.OS // NOMAD1331</text>
+
+    <text x="1152" y="48" text-anchor="end" fill="#94A3B8" font-family="'Cascadia Code', 'Consolas', monospace" font-size="12" letter-spacing="1.2">19.0760° N · 72.8777° E  |  NAVI MUMBAI, IN</text>
+
+    <line x1="48" y1="70" x2="1152" y2="70" stroke="#FFFFFF" stroke-opacity="0.07" stroke-width="1"/>
+
+    <!-- Centerpiece Title & Tagline -->
+    <text x="48" y="142" fill="#F8FAFC" font-family="'Segoe UI', 'Inter', system-ui, sans-serif" font-size="52" font-weight="800" letter-spacing="4">NOMAD</text>
+    <text x="294" y="142" fill="url(#prism)" font-family="'Segoe UI', 'Inter', system-ui, sans-serif" font-size="52" font-weight="300" letter-spacing="3">LABS</text>
+
+    <text x="48" y="186" fill="#E2E8F0" font-family="'Segoe UI', 'Inter', system-ui, sans-serif" font-size="22" font-weight="600" letter-spacing="0.3">Crafting digital tools that don't exist yet.</text>
+    <text x="48" y="216" fill="#94A3B8" font-family="'Segoe UI', 'Inter', system-ui, sans-serif" font-size="15" font-weight="400" letter-spacing="0.2">Not here to follow interfaces. Here to invent them.</text>
+
+    <!-- Right-side geometric prism emblem -->
+    <g transform="translate(1030, 108)" opacity="0.9">
+      <polygon points="60,0 120,35 120,105 60,140 0,105 0,35" fill="#0B0E14" stroke="url(#prism)" stroke-width="1.4"/>
+      <polygon points="60,14 106,41 106,99 60,126 14,99 14,41" fill="none" stroke="#FFFFFF" stroke-opacity="0.08" stroke-width="1"/>
+      <path d="M40 94 V46 L80 94 V46" fill="none" stroke="url(#prism)" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+
+    <!-- Bottom divider & metadata -->
+    <line x1="48" y1="254" x2="1152" y2="254" stroke="#FFFFFF" stroke-opacity="0.07" stroke-width="1"/>
+
+    <text x="48" y="286" fill="#64748B" font-family="'Cascadia Code', 'Consolas', monospace" font-size="11.5" letter-spacing="1.4">INDIE ANDROID  ·  AI &amp; FORENSICS  ·  C++20 SYSTEMS  ·  3D LABS</text>
+
+    <!-- Live nomad1331.vercel.app pill -->
+    <g transform="translate(932, 266)">
+      <rect x="0" y="0" width="220" height="30" rx="15" fill="#0D1118" stroke="url(#prismSoft)" stroke-width="1.2"/>
+      <circle cx="18" cy="15" r="3.5" fill="#38BDF8"/>
+      <text x="32" y="19" fill="#E2E8F0" font-family="'Cascadia Code', 'Consolas', monospace" font-size="12" font-weight="600" letter-spacing="0.4">nomad1331.vercel.app</text>
+    </g>
+  </g>
+
+  <!-- Subtle prism hairline outer border -->
+  <rect x="1" y="1" width="1198" height="318" rx="14" stroke="url(#prismSoft)" stroke-width="1.2"/>
+</svg>
