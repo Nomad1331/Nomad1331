@@ -1,55 +1,34 @@
-<svg width="1200" height="320" viewBox="0 0 1200 320" fill="none" xmlns="http://www.w3.org/2000/svg">
-  <defs>
-    <linearGradient id="obsidian" x1="0" y1="0" x2="1200" y2="320" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#060709"/>
-      <stop offset="50%" stop-color="#090B10"/>
-      <stop offset="100%" stop-color="#060709"/>
-    </linearGradient>
-    <linearGradient id="prism" x1="0" y1="0" x2="1200" y2="0" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#8B5CF6"/>
-      <stop offset="50%" stop-color="#6366F1"/>
-      <stop offset="100%" stop-color="#38BDF8"/>
-    </linearGradient>
-    <linearGradient id="prismSoft" x1="0" y1="0" x2="1200" y2="0" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#8B5CF6" stop-opacity="0.45"/>
-      <stop offset="50%" stop-color="#38BDF8" stop-opacity="0.22"/>
-      <stop offset="100%" stop-color="#8B5CF6" stop-opacity="0.45"/>
-    </linearGradient>
-    <clipPath id="frameClip">
-      <rect x="1" y="1" width="1198" height="318" rx="12"/>
-    </clipPath>
-  </defs>
+<svg width="1200" height="340" viewBox="0 0 1200 340" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1200" height="340" fill="#08090C"/>
 
-  <g clip-path="url(#frameClip)">
-    <rect width="1200" height="320" fill="url(#obsidian)"/>
-    <!-- Traced Monochrome Geometric Tech Background -->
-  <g transform="scale(0.55249,0.44199)" fill="#181F2C" fill-opacity="0.72">
-    <path d="M0,0L2172,0l0,724L0,724Z"/>
+  <!-- Bold diagonal geometric side-wings from Monochrome Geometric Tech Background -->
+  <g transform="scale(0.55249,0.46961)" fill="#E6E8EB">
+    <path d="M8,8L18,8L74,64l5,6l8,7l8,9l8,7l10,11l8,7l6,7l8,7l15,15l0,149l-4-2l-2-4l-4-2l-12-12l0-2l-4-2L8,149Z" transform="translate(-8.00,-8.00)"/>
+    <path d="M2091,8l89,0l0,88l-15,14l-27,27l-6,5l-5,6l-8,7l-59,59l-2,0l0,2l-6,5l-7,8l-10,9l-56,56l-7,6l-7,8l-12,11l-43,43l-6,5l0-174l11-11l5-4l7-8l9-8l7-8l11-10l6-7l8-7l7-8l8-7l77-77l8-7l4-5l8-7Z" transform="translate(-8.00,-8.00)"/>
+    <path d="M2179,120l1,0l0,45l-8,8l-6,5l-7,8l-8,7l-24,24l-8,7l-6,7l-8,7l-28,28l-8,7l-5,4l0-43l75-75l8-7l5-6l8-7Z" transform="translate(-8.00,-8.00)"/>
+    <path d="M8,165l5,3l11,11l5,6l8,7l9,10l8,7l6,7l8,7l21,21l5,6l8,7l9,10l8,7l4,4l0,2l4,2l11,11l4,5l8,7l6,7l8,7l7,7l0,2l4,2l10,10l5,6l8,7l5,5l0,2l4,2l9,9l7,8l8,7l9,10l7,6l7,8l8,7l7,8l44,44l7,8l89,89l4,5l5,4l7,8l0,1l-56,0l-33-33l-7-8l-31-31l-7-8l-25-25l-7-8l-67-67l-7-8l-43-43l-4-5L93,303l0-2l-4-2L8,218Z" transform="translate(-8.00,-8.00)"/>
+    <path d="M178,241l7,6l15,15l8,7l45,45l8,7l5,5l0,2l4,2l29,29l0,80l-7-6L178,319Z" transform="translate(-8.00,-8.00)"/>
+    <path d="M2052,245l1,0l0,71l-39,39l-8,7l-8,9l-8,7l-6,7l-8,7l-74,74l-8,7l-39,39l-4,2l0-72l8-7l40-40l8-7l32-32l8-7l50-50l12-11l42-42Z" transform="translate(-8.00,-8.00)"/>
+    <path d="M8,290l7,6l43,43l4,5l8,7l8,9l8,7l36,36l4,5l8,7l5,5l0,2l4,2l0,308l-26,0L90,705l-5-4l-7-8l-9-8l-7-8l-8-7l-9-10l-8-7l-5-6l-8-7L8,624Z" transform="translate(-8.00,-8.00)"/>
+    <path d="M2179,324l1,0l0,189l-11,11l-8,7l-36,36l-8,7l-34,34l-11,10l-1,2l-67,1l-35,35l-15,14l-50,50l-12,11l-1,1l-38,0l6-8l17-16l24-24l6-5l7-8l13-12l82-82l2,0l2-4l7-7l8-7l18-18l1-146l5-1l58-1l15-16l8-7l37-37l8-7Z" transform="translate(-8.00,-8.00)"/>
+    <path d="M1866,364l17,0l18,1l-6,7l-19,19l-7,8l-4,2l0,2l-16,16l-8,7l-40,40l-1,0l-1-8l0-31l11-11l4-5l8-7l28-28l7-6l4-5Z" transform="translate(-8.00,-8.00)"/>
+    <path d="M2033,404l1,0l1,9l0,124l-12,11l-7,8l-8,7l-74,74l-4,3l0-133l8-8l7-8l12-12l15-14l7-8l6-5l7-8l10-9l7-8l9-8l7-8Z" transform="translate(-8.00,-8.00)"/>
+    <path d="M155,433l6,5l7,8l17,17l7,8l26,26l7,8l25,25l7,8l6,5l7,8l13,13l5,6l8,7l7,8l24,24l7,8l13,13l6,7l7,6l7,8l42,42l7,8l8,7l9,10l10,10l2,4l-73,0l-10-10l-5-6l-24-24l-7-8l-20-20l-7-8l-32-32l-7-8l-24-24l-7-8l-30-30l-7-8l-15-15l-7-8l-16-16l0-67Z" transform="translate(-8.00,-8.00)"/>
+    <path d="M1828,463l1,0l1,9l0,59l-8,9l-8,7l-47,47l-8,7l-51,51l-8,7l-50,50l-10,9l-14,14l-70,0l6-7l56-56l12-11l5-6l8-7l39-39l15-14l37-37l8-7l7-8l8-7l41-41l8-7l10-11l8-7Z" transform="translate(-8.00,-8.00)"/>
+    <path d="M2179,525l1,0l0,207l-210,0l3-5l10-10l8-7l73-73l6-5l6-7l2,0l2-4l8-7l44-44l8-7l34-34Z" transform="translate(-8.00,-8.00)"/>
+    <path d="M377,591l98,0l29,29l14,15l19,19l7,8l22,22l12,13l25,25l6,8l-14,1l-73,0l-12-1l-31-31l-14-15l-22-22l-7-8l-19-19l-14-15l-17-17l-9-10Z" transform="translate(-8.00,-8.00)"/>
+    <path d="M8,634l7,6l62,62l6,5l5,5l7,8l6,5l5,5l1,2L8,732Z" transform="translate(-8.00,-8.00)"/>
   </g>
 
-    <!-- Hairline prism top accent -->
-    <rect x="0" y="0" width="1200" height="2" fill="url(#prism)"/>
+  <!-- Top small tracked text -->
+  <text x="600" y="90" text-anchor="middle" fill="#CBD5E1" font-family="'Cascadia Code', 'Consolas', monospace" font-size="12.5" font-weight="500" letter-spacing="3">INDEPENDENT SOFTWARE  /  1331</text>
 
-    <!-- Top telemetry row -->
-    <circle cx="52" cy="40" r="3.5" fill="#38BDF8"/>
-    <text x="68" y="44" fill="#E2E8F0" font-family="'Cascadia Code', 'Consolas', monospace" font-size="11.5" font-weight="600" letter-spacing="2">NOMAD.OS // NOMAD1331</text>
-    <text x="1152" y="44" text-anchor="end" fill="#64748B" font-family="'Cascadia Code', 'Consolas', monospace" font-size="11.5" letter-spacing="1.2">19.0760° N · 72.8777° E  //  NAVI MUMBAI, IN</text>
-    <line x1="48" y1="64" x2="1152" y2="64" stroke="#FFFFFF" stroke-opacity="0.07" stroke-width="1"/>
+  <!-- Corner viewfinder brackets -->
+  <path d="M276 116 V104 H288" stroke="#E6E8EB" stroke-width="2" fill="none"/>
+  <path d="M912 104 H924 V116" stroke="#E6E8EB" stroke-width="2" fill="none"/>
 
-    <!-- Traced N Monogram -->
-  <g transform="translate(52.00,92.00) scale(0.36667)" fill="#F4F6FA">
-    <path d="M5,0L82,0L96,19l13,18l10,14l13,18l12,17l13,18l10,14l3,4l0,40l-26,0l-10-13l-14-20l-10-14L98,98L88,84L76,67L67,55L49,55L38,42l-7-9L17,16L6,3Z"/>
-    <path d="M189,0l46,0l0,50l-40,0l-7-1Z"/>
-    <path d="M1,1L6,6L17,19L28,33l7,8L47,56l0,243L1,299Z"/>
-    <path d="M189,53l46,0l0,243l-5-5l-12-14l-8-10l-11-13l-9-11l-1-1Z"/>
-    <path d="M66,133l22,0l14,19l14,20l13,18l12,17l13,18l12,17l1,1l21,1l8,9l11,14l12,14l14,17l0,1l-80,0l-12-17l-13-18l-12-17l-13-18L93,215L67,179l-1-2Z"/>
-  </g>
-
-    <!-- Vertical divider -->
-    <line x1="160.5" y1="90" x2="160.5" y2="206" stroke="#FFFFFF" stroke-opacity="0.12" stroke-width="1"/>
-
-    <!-- Traced NOMAD LABS Stencil Logo -->
-  <g transform="translate(182.53,96.00) scale(0.23009)" fill="#F4F6FA">
+  <!-- Centered Traced NOMAD LABS Stencil Logo -->
+  <g transform="translate(289.49,132.00) scale(0.30088)" fill="#F4F6FA">
     <path d="M149,1l58,0l1,3l0,176l-2,0l-7-11l-13-19l-11-16l-13-19l-7-10l-5-7l-1-54Z"/>
     <path d="M248,1L388,1l34,34l1,2l0,148l-15,15l-6-4l-7-7l-8-7l-15-14l-4-3l-1-66l0-45l-4-3l-72,0l-7,4l-5-1l-16-8L240,34l-10-6l4-7l7-10Z"/>
     <path d="M644,1l30,0l1,44l0,181l-56,0l-1-7l0-126l-6,3l-9,8l-4-2l-7-7l-8-7l-10-9l6-9l10-12l10-13l14-17l9-11L634,4l1-2Z"/>
@@ -60,7 +39,7 @@
     <path d="M1666,1l163,0l12,13l15,16l5,6l-1,55l-2,0l-2,4l-10,10l-4,5l2,4l15,14l5,4l0,63l-8,8l-7,8l-13,13l-1,2l-167,0l0-87l55,0l1,14l0,25l84-1l2-2l0-35l-5-5l-137-1l0-39l2-1l134-1l3-3l0-38l-3-3l-135-1l-2-2l-1-24Z"/>
     <path d="M1898,1l165,0l0,46l-1,1l-113,0l-1,1l-1,19l-11-6l-4-2l0-2l-5-1l-23-13l-22-12l2-6l13-24Z"/>
     <path d="M6,2L75,2l34,51l29,43l10,15l21,31l8,12l15,22l11,16l6,12l2,15l1,7l-62,0l-7-12l-11-17L96,140L86,124L75,107L67,95L56,79L47,66L32,44L24,32L13,16L5,4Z"/>
-    <path d="M441,2l56,0l12,14l9,10l9,11l13,14l7,8l11,12l7,8l2,4l4-1l17,16l10,9l13,13l-2,4l-9,11l-12,14l-7,8l-7-6l-15-15l-7-8l-25-25l-7-8L507,80L496,67l-9-11L475,43l-9-11l-9-10l-8-10l-5-5Z"/>
+    <path d="M441,2l56,0l12,14l9,10l9,11l13,14l7,8l11,12l7,8l2,4l4-1l17,16l10,9l-2,4l-30,30l-4-2l-12-13l-23-23l-7-8L507,80L496,67l-9-11L475,43l-9-11l-9-10l-8-10l-5-5Z"/>
     <path d="M761,3l2,0l5,12l5,18l9,26l9,25l-1,9l-17,48l-17,47l-12,34l-2,4l-57,0l3-12l16-47l7-21l13-37l10-28l12-34l13-36Z"/>
     <path d="M1497,3l2,0l9,30l5,13l7,20l5,12l1,7l-15,40l-8,20l-12,31l-7,19l-12,30l-1,1l-55,0l-1-2l13-36l8-21l7-20l6-16l19-51l10-26l7-20l8-20Z"/>
     <path d="M436,5l4,4l27,33l22,26l5,6l0,152l-57,0l-1-1Z"/>
@@ -68,28 +47,13 @@
     <path d="M226,34l16,8l19,10l21,12l1,109l3,3l78,0l1-1l5,0l10,9l11,9l12,10l-2,5l-11,15l-2,3l-131,0l-32-32L224,61l0-25l2,0Z"/>
     <path d="M1881,37l5,2l28,16l9,5l20,11l23,11l44,22l17,8l23,11l13,6l1,61l-6-2l-15-10l-25-15l-11-7l-21-10l-23-11l-27-13l-20-9l-15-7l-17-9l-2-29Z"/>
     <path d="M1667,53l55,0l1,19l0,18l-55,0l-1-24Z"/>
-    <path d="M521,105l4,2l53,53l-21,28l-2,0l-9-11l-11-13l-11-14l-12-15l-7-10l-1-5l3-3l2,0l0-2l8-6Z"/>
     <path d="M784,145l35,0l11,29l5,13l0,4l-65,0l1-7l12-36Z"/>
     <path d="M1518,145l38,0l6,14l11,29l0,3l-69,0l-1-3l14-41Z"/>
     <path d="M1999,157l10,5l17,11l14,9l13,8l9,6l-2,5l-11,18l-5,7l-162,0l-1-2l0-45l1-1l116-1Z"/>
     <path d="M1270,175l131,0l1,1l0,50l-185,0l6-7l13-13l8-7l12-12l8-7Z"/>
   </g>
 
-    <!-- Taglines -->
-    <text x="182.5" y="178" fill="#E2E8F0" font-family="'Segoe UI', 'Inter', system-ui, sans-serif" font-size="19" font-weight="600" letter-spacing="0.3">Crafting digital tools that don't exist yet.</text>
-    <text x="182.5" y="204" fill="#94A3B8" font-family="'Segoe UI', 'Inter', system-ui, sans-serif" font-size="14" font-weight="400">Not here to follow interfaces. Here to invent them.</text>
-
-    <!-- Bottom divider & metadata -->
-    <line x1="48" y1="252" x2="1152" y2="252" stroke="#FFFFFF" stroke-opacity="0.07" stroke-width="1"/>
-    <text x="48" y="285" fill="#64748B" font-family="'Cascadia Code', 'Consolas', monospace" font-size="11.5" letter-spacing="1.4">INDIE ANDROID  ·  AI &amp; FORENSICS  ·  C++20 SYSTEMS  ·  3D LABS</text>
-
-    <!-- Live site pill -->
-    <g transform="translate(932, 265)">
-      <rect x="0" y="0" width="220" height="30" rx="15" fill="#0D1017" stroke="url(#prismSoft)" stroke-width="1.2"/>
-      <circle cx="18" cy="15" r="3.5" fill="#38BDF8"/>
-      <text x="32" y="19" fill="#E2E8F0" font-family="'Cascadia Code', 'Consolas', monospace" font-size="12" font-weight="600">nomad1331.vercel.app</text>
-    </g>
-  </g>
-
-  <rect x="1" y="1" width="1198" height="318" rx="12" stroke="url(#prismSoft)" stroke-width="1.2"/>
+  <!-- Tagline & bottom micro text -->
+  <text x="600" y="232" text-anchor="middle" fill="#F4F6FA" font-family="'Segoe UI', 'Inter', system-ui, sans-serif" font-size="16" font-weight="700" letter-spacing="1.4">CRAFTING DIGITAL TOOLS THAT DON'T EXIST YET.</text>
+  <text x="600" y="264" text-anchor="middle" fill="#94A3B8" font-family="'Cascadia Code', 'Consolas', monospace" font-size="11" font-weight="500" letter-spacing="2.4">BUILD   /   SYSTEMS   /   RESEARCH   /   EXPERIMENTS</text>
 </svg>

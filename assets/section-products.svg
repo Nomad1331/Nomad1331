@@ -1,14 +1,11 @@
-<svg width="1200" height="84" viewBox="0 0 1200 84" fill="none" xmlns="http://www.w3.org/2000/svg">
-  <defs>
-    <linearGradient id="prism" x1="0" y1="0" x2="1200" y2="0" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#8B5CF6"/>
-      <stop offset="100%" stop-color="#38BDF8"/>
-    </linearGradient>
-  </defs>
-  <rect x="1" y="1" width="1198" height="82" rx="10" fill="#060709" stroke="#1A1F29" stroke-width="1.2"/>
-  <rect x="1" y="1" width="1198" height="2" rx="1" fill="url(#prism)"/>
-  <text x="28" y="47" fill="url(#prism)" font-family="'Cascadia Code', 'Consolas', monospace" font-size="15" font-weight="700" letter-spacing="1.2">01 //</text>
-  <g transform="translate(90.00,25.00) scale(0.17347)" fill="#F4F6FA">
+<svg width="1200" height="92" viewBox="0 0 1200 92" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1200" height="92" fill="#08090C"/>
+  <!-- Chamfered bone-white number block -->
+  <polygon points="10,12 96,12 110,26 110,66 10,66" fill="#F0EFEA"/>
+  <text x="58" y="49" text-anchor="middle" fill="#08090C" font-family="'Segoe UI', 'Inter', system-ui, sans-serif" font-size="30" font-weight="800">01</text>
+
+  <!-- Title & Subtitle -->
+  <g transform="translate(134.00,15.00) scale(0.19388)" fill="#F0EFEA">
     <path d="M700,1L829,1l13,13l8,7l10,10l0,64l-9,10l-20,20l-77,0l-1-3l0-33l1-4l50-1l6-6l0-29l-6-6l-62-1L726,27l-5-5L709,11l-7-6l0-2l-2,0Z"/>
     <path d="M876,1l128,0l10,9l8,7l20,18l0,55l-1,12l-5,4l-5-1l-13-11l-10-10l-7-8l-7-7l-4-7l-1-13l-7-6l-62-1l0-2l-4-2l-10-9l-8-7L886,11L876,2Z"/>
     <path d="M1104,1l107,0l22,22l4,3l0,2l3,1l2,3l0,129l-7,7l-2,3l-2,0l-1,3l-6-4l-19-19l-8-7l-3-3l-1-94l-5-4l-61,0l-6,4l-5-2l-9-8l-10-8l-11-8l-6-5l3-5l9-9Z"/>
@@ -41,5 +38,19 @@
     <path d="M2062,136l14,8l18,11l19,12l4,3l-2,5l-12,17l-2,3l-145,0l0-42l106-1Z"/>
     <path d="M1455,146l114,0l7,8l8,8l7,8l16,17l-2,4l-4,4l-116,0l-7-7l-7-8l-10-9l-6-6Z"/>
   </g>
-  <text x="1172" y="46" text-anchor="end" fill="#64748B" font-family="'Cascadia Code', 'Consolas', monospace" font-size="11.5" letter-spacing="1.6">PLAY STORE · GUMROAD</text>
+  <text x="134" y="72" fill="#CBD5E1" font-family="'Cascadia Code', 'Consolas', monospace" font-size="11.5" font-weight="600" letter-spacing="2.2">ANDROID LAUNCHERS / PLAY STORE / GUMROAD</text>
+
+  <!-- 6 slanted parallel bars -->
+  <g>
+    <polygon points="1094.0,16 1101.0,16 1089.0,64 1082.0,64" fill="#F0EFEA"/>
+    <polygon points="1111.0,16 1118.0,16 1106.0,64 1099.0,64" fill="#F0EFEA"/>
+    <polygon points="1128.0,16 1135.0,16 1123.0,64 1116.0,64" fill="#F0EFEA"/>
+    <polygon points="1145.0,16 1152.0,16 1140.0,64 1133.0,64" fill="#F0EFEA"/>
+    <polygon points="1162.0,16 1169.0,16 1157.0,64 1150.0,64" fill="#F0EFEA"/>
+    <polygon points="1179.0,16 1186.0,16 1174.0,64 1167.0,64" fill="#F0EFEA"/>
+  </g>
+
+  <!-- Bottom rule with thick segment under number block -->
+  <line x1="10" y1="84" x2="1188" y2="84" stroke="#F0EFEA" stroke-width="1.5"/>
+  <rect x="10" y="81.5" width="100" height="5" fill="#F0EFEA"/>
 </svg>
