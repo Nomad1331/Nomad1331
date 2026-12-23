@@ -1,5 +1,5 @@
-<svg width="1200" height="276" viewBox="0 0 1200 276" fill="none" xmlns="http://www.w3.org/2000/svg">
-  <rect width="1200" height="276" fill="#08090C"/>
+<svg width="1200" height="92" viewBox="0 0 1200 92" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1200" height="92" fill="#08090C"/>
   <!-- Chamfered bone-white number block -->
   <polygon points="10,12 96,12 110,26 110,66 10,66" fill="#F0EFEA"/>
   <text x="58" y="49" text-anchor="middle" fill="#08090C" font-family="'Segoe UI', 'Inter', system-ui, sans-serif" font-size="30" font-weight="800">03</text>
@@ -55,27 +55,4 @@
   <!-- Bottom rule with thick segment under number block -->
   <line x1="10" y1="84" x2="1188" y2="84" stroke="#F0EFEA" stroke-width="1.5"/>
   <rect x="10" y="81.5" width="100" height="5" fill="#F0EFEA"/>
-  <text x="14" y="118" fill="#94A3B8" font-family="'Cascadia Code', 'Consolas', monospace" font-size="11.5" font-weight="700">01</text>
-  <text x="52" y="118" fill="#F0EFEA" font-family="'Cascadia Code', 'Consolas', monospace" font-size="12" font-weight="700" letter-spacing="1.2">ANDROID</text>
-  <text x="184" y="118" fill="#CBD5E1" font-family="'Segoe UI', 'Inter', system-ui, sans-serif" font-size="13">Kotlin · Jetpack Compose · AOSP Launcher2/3 · SystemUI · Gradle</text>
-  <line x1="14" y1="127" x2="1186" y2="127" stroke="#F0EFEA" stroke-opacity="0.1" stroke-width="1"/>
-  <text x="14" y="146" fill="#94A3B8" font-family="'Cascadia Code', 'Consolas', monospace" font-size="11.5" font-weight="700">02</text>
-  <text x="52" y="146" fill="#F0EFEA" font-family="'Cascadia Code', 'Consolas', monospace" font-size="12" font-weight="700" letter-spacing="1.2">FRONTEND</text>
-  <text x="184" y="146" fill="#CBD5E1" font-family="'Segoe UI', 'Inter', system-ui, sans-serif" font-size="13">React · TypeScript · Tailwind CSS · Three.js · WebGL · Vite</text>
-  <line x1="14" y1="155" x2="1186" y2="155" stroke="#F0EFEA" stroke-opacity="0.1" stroke-width="1"/>
-  <text x="14" y="174" fill="#94A3B8" font-family="'Cascadia Code', 'Consolas', monospace" font-size="11.5" font-weight="700">03</text>
-  <text x="52" y="174" fill="#F0EFEA" font-family="'Cascadia Code', 'Consolas', monospace" font-size="12" font-weight="700" letter-spacing="1.2">BACKEND</text>
-  <text x="184" y="174" fill="#CBD5E1" font-family="'Segoe UI', 'Inter', system-ui, sans-serif" font-size="13">Python · FastAPI · Node.js · PostgreSQL · Docker · GitHub Actions</text>
-  <line x1="14" y1="183" x2="1186" y2="183" stroke="#F0EFEA" stroke-opacity="0.1" stroke-width="1"/>
-  <text x="14" y="202" fill="#94A3B8" font-family="'Cascadia Code', 'Consolas', monospace" font-size="11.5" font-weight="700">04</text>
-  <text x="52" y="202" fill="#F0EFEA" font-family="'Cascadia Code', 'Consolas', monospace" font-size="12" font-weight="700" letter-spacing="1.2">AI / ML</text>
-  <text x="184" y="202" fill="#CBD5E1" font-family="'Segoe UI', 'Inter', system-ui, sans-serif" font-size="13">PyTorch · Whisper + LoRA · Qiskit · Agentic Workflows · LLM Guardrails</text>
-  <line x1="14" y1="211" x2="1186" y2="211" stroke="#F0EFEA" stroke-opacity="0.1" stroke-width="1"/>
-  <text x="14" y="230" fill="#94A3B8" font-family="'Cascadia Code', 'Consolas', monospace" font-size="11.5" font-weight="700">05</text>
-  <text x="52" y="230" fill="#F0EFEA" font-family="'Cascadia Code', 'Consolas', monospace" font-size="12" font-weight="700" letter-spacing="1.2">SYSTEMS</text>
-  <text x="184" y="230" fill="#CBD5E1" font-family="'Segoe UI', 'Inter', system-ui, sans-serif" font-size="13">C++20 · Lock-Free Concurrency · CMake · Linux · MNA/Physics Solvers</text>
-  <line x1="14" y1="239" x2="1186" y2="239" stroke="#F0EFEA" stroke-opacity="0.1" stroke-width="1"/>
-  <text x="14" y="258" fill="#94A3B8" font-family="'Cascadia Code', 'Consolas', monospace" font-size="11.5" font-weight="700">06</text>
-  <text x="52" y="258" fill="#F0EFEA" font-family="'Cascadia Code', 'Consolas', monospace" font-size="12" font-weight="700" letter-spacing="1.2">DFIR</text>
-  <text x="184" y="258" fill="#CBD5E1" font-family="'Segoe UI', 'Inter', system-ui, sans-serif" font-size="13">Android Malware Forensics · JADX · ADB · Static Analysis · Regex Verification</text>
 </svg>
