@@ -66,8 +66,20 @@
 
 <img src="./assets/section-connect.svg" alt="04 // CONNECT" width="100%" />
 
-<br /><br />
-
-*Got a launcher idea or a product vision you can't build alone? Reach out via* <a href="https://nomad1331.vercel.app"><img src="https://img.shields.io/badge/NOMAD%20LABS-nomad1331.vercel.app-0D1016?style=flat-square&labelColor=181C23&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0iI0YwRUZFQSI%2BPHBvbHlnb24gcG9pbnRzPSIzLDEgNyw1IDcsMjMgMywyMyIvPjxwb2x5Z29uIHBvaW50cz0iNCwwIDEwLDAgMTcsMTAgMTcsMTQgMTQsMTQgNyw0Ii8%2BPHBvbHlnb24gcG9pbnRzPSI3LDEwIDEwLDEwIDE3LDIwIDE0LDIzIDcsMTMiLz48cG9seWdvbiBwb2ludHM9IjE3LDUgMjEsNSAyMSwyMiAxNywxOCIvPjxwb2x5Z29uIHBvaW50cz0iMTcsMCAyMSwwIDIxLDQgMTcsNCIvPjwvc3ZnPg%3D%3D" alt="nomad1331.vercel.app" /></a>
-
 </div>
+
+| # | Scope | Focus |
+| :--- | :--- | :--- |
+| `01` | **CUSTOM LAUNCHERS** | Android home replacements, HUD interfaces & tactile shells |
+| `02` | **ZERO-TO-LAUNCH BUILDS** | AI tools, CLI systems & interactive product prototypes |
+| `03` | **RESEARCH & AUDITS** | Android DFIR investigations & verification tooling |
+
+<p align="center">
+  <em>Got a launcher idea or a product vision you can't build alone?</em>
+</p>
+
+<p align="center">
+  <a href="https://nomad1331.vercel.app"><img src="https://img.shields.io/badge/NOMAD%20LABS-nomad1331.vercel.app-0D1016?style=flat-square&labelColor=181C23&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0iI0YwRUZFQSI%2BPHBvbHlnb24gcG9pbnRzPSIzLDEgNyw1IDcsMjMgMywyMyIvPjxwb2x5Z29uIHBvaW50cz0iNCwwIDEwLDAgMTcsMTAgMTcsMTQgMTQsMTQgNyw0Ii8%2BPHBvbHlnb24gcG9pbnRzPSI3LDEwIDEwLDEwIDE3LDIwIDE0LDIzIDcsMTMiLz48cG9seWdvbiBwb2ludHM9IjE3LDUgMjEsNSAyMSwyMiAxNywxOCIvPjxwb2x5Z29uIHBvaW50cz0iMTcsMCAyMSwwIDIxLDQgMTcsNCIvPjwvc3ZnPg%3D%3D" alt="nomad1331.vercel.app" /></a>
+  <a href="mailto:shaikh.talha1710@gmail.com"><img src="https://img.shields.io/badge/EMAIL-shaikh.talha1710%40gmail.com-0D1016?style=flat-square&labelColor=181C23&logo=gmail&logoColor=F0EFEA" alt="Email" /></a>
+  <a href="https://www.linkedin.com/in/talha-shaikh-engg"><img src="https://img.shields.io/badge/LINKEDIN-TALHA%20SHAIKH-0D1016?style=flat-square&labelColor=181C23&logo=linkedin&logoColor=F0EFEA" alt="LinkedIn" /></a>
+</p>
