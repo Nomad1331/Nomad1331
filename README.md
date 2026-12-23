@@ -6,7 +6,7 @@
 
 <br /><br />
 
-<a href="https://nomad1331.vercel.app"><img src="https://img.shields.io/badge/PORTFOLIO-nomad1331.vercel.app-0D1016?style=flat-square&labelColor=181C23&logo=vercel&logoColor=F0EFEA" alt="Portfolio" /></a>
+<a href="https://nomad1331.vercel.app"><img src="https://img.shields.io/badge/PORTFOLIO-nomad1331.vercel.app-0D1016?style=flat-square&labelColor=181C23&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0iI0YwRUZFQSI%2BPHBvbHlnb24gcG9pbnRzPSIzLDEgNyw1IDcsMjMgMywyMyIvPjxwb2x5Z29uIHBvaW50cz0iNCwwIDEwLDAgMTcsMTAgMTcsMTQgMTQsMTQgNyw0Ii8%2BPHBvbHlnb24gcG9pbnRzPSI3LDEwIDEwLDEwIDE3LDIwIDE0LDIzIDcsMTMiLz48cG9seWdvbiBwb2ludHM9IjE3LDUgMjEsNSAyMSwyMiAxNywxOCIvPjxwb2x5Z29uIHBvaW50cz0iMTcsMCAyMSwwIDIxLDQgMTcsNCIvPjwvc3ZnPg%3D%3D" alt="Portfolio" /></a>
 <a href="https://play.google.com/store/apps/dev?id=8055926960491239363"><img src="https://img.shields.io/badge/GOOGLE%20PLAY-NOMAD%20LABS-0D1016?style=flat-square&labelColor=181C23&logo=googleplay&logoColor=F0EFEA" alt="Google Play" /></a>
 <a href="https://nomad1331.gumroad.com"><img src="https://img.shields.io/badge/GUMROAD-STORE-0D1016?style=flat-square&labelColor=181C23&logo=gumroad&logoColor=F0EFEA" alt="Gumroad" /></a>
 <a href="https://www.linkedin.com/in/talha-shaikh-engg"><img src="https://img.shields.io/badge/LINKEDIN-TALHA%20SHAIKH-0D1016?style=flat-square&labelColor=181C23&logo=linkedin&logoColor=F0EFEA" alt="LinkedIn" /></a>
@@ -49,34 +49,25 @@
 
 <img src="./assets/section-arsenal.svg" alt="03 // ARSENAL" width="100%" />
 
-<br /><br />
+</div>
 
-<img src="https://img.shields.io/badge/Android-0D1016?style=flat-square&logo=android&logoColor=F0EFEA" alt="Android" />
-<img src="https://img.shields.io/badge/Kotlin-0D1016?style=flat-square&logo=kotlin&logoColor=F0EFEA" alt="Kotlin" />
-<img src="https://img.shields.io/badge/React-0D1016?style=flat-square&logo=react&logoColor=F0EFEA" alt="React" />
-<img src="https://img.shields.io/badge/Next.js-0D1016?style=flat-square&logo=nextdotjs&logoColor=F0EFEA" alt="Next.js" />
-<img src="https://img.shields.io/badge/TypeScript-0D1016?style=flat-square&logo=typescript&logoColor=F0EFEA" alt="TypeScript" />
-<img src="https://img.shields.io/badge/Tailwind%20CSS-0D1016?style=flat-square&logo=tailwindcss&logoColor=F0EFEA" alt="Tailwind CSS" />
-<img src="https://img.shields.io/badge/Python-0D1016?style=flat-square&logo=python&logoColor=F0EFEA" alt="Python" />
-<img src="https://img.shields.io/badge/FastAPI-0D1016?style=flat-square&logo=fastapi&logoColor=F0EFEA" alt="FastAPI" />
+| # | Domain | Stack |
+| :--- | :--- | :--- |
+| `01` | **ANDROID** | Kotlin · Jetpack Compose · AOSP Launcher2/3 · SystemUI · Gradle |
+| `02` | **FRONTEND** | React · Next.js · TypeScript · Tailwind CSS · Three.js · WebGL2 · Vite |
+| `03` | **BACKEND** | Python · FastAPI · Node.js · PostgreSQL · Docker · GitHub Actions |
+| `04` | **AI / ML** | PyTorch · Whisper · PEFT LoRA · Qiskit · Agentic Workflows · LLM Guardrails |
+| `05` | **SYSTEMS** | C++20 · Lock-Free Concurrency · CMake · Linux · MNA / Physics Solvers |
+| `06` | **DFIR** | Android Malware Forensics · JADX · ADB · Static Analysis · Regex Verification |
+
+<div align="center">
 
 <br />
-
-<img src="https://img.shields.io/badge/C%2B%2B20-0D1016?style=flat-square&logo=cplusplus&logoColor=F0EFEA" alt="C++20" />
-<img src="https://img.shields.io/badge/PyTorch-0D1016?style=flat-square&logo=pytorch&logoColor=F0EFEA" alt="PyTorch" />
-<img src="https://img.shields.io/badge/Whisper-0D1016?style=flat-square&logo=openai&logoColor=F0EFEA" alt="Whisper" />
-<img src="https://img.shields.io/badge/PEFT%20LoRA-0D1016?style=flat-square&logo=huggingface&logoColor=F0EFEA" alt="PEFT LoRA" />
-<img src="https://img.shields.io/badge/Three.js-0D1016?style=flat-square&logo=threedotjs&logoColor=F0EFEA" alt="Three.js" />
-<img src="https://img.shields.io/badge/WebGL2-0D1016?style=flat-square&logo=webgl&logoColor=F0EFEA" alt="WebGL2" />
-<img src="https://img.shields.io/badge/ADB-0D1016?style=flat-square&logo=android&logoColor=F0EFEA" alt="ADB" />
-<img src="https://img.shields.io/badge/Git-0D1016?style=flat-square&logo=git&logoColor=F0EFEA" alt="Git" />
-
-<br /><br />
 
 <img src="./assets/section-connect.svg" alt="04 // CONNECT" width="100%" />
 
 <br /><br />
 
-*Got a launcher idea or a product vision you can't build alone? Reach out via* <a href="https://nomad1331.vercel.app"><img src="https://img.shields.io/badge/NOMAD%20LABS-nomad1331.vercel.app-0D1016?style=flat-square&labelColor=181C23&logo=vercel&logoColor=F0EFEA" alt="nomad1331.vercel.app" /></a>
+*Got a launcher idea or a product vision you can't build alone? Reach out via* <a href="https://nomad1331.vercel.app"><img src="https://img.shields.io/badge/NOMAD%20LABS-nomad1331.vercel.app-0D1016?style=flat-square&labelColor=181C23&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0iI0YwRUZFQSI%2BPHBvbHlnb24gcG9pbnRzPSIzLDEgNyw1IDcsMjMgMywyMyIvPjxwb2x5Z29uIHBvaW50cz0iNCwwIDEwLDAgMTcsMTAgMTcsMTQgMTQsMTQgNyw0Ii8%2BPHBvbHlnb24gcG9pbnRzPSI3LDEwIDEwLDEwIDE3LDIwIDE0LDIzIDcsMTMiLz48cG9seWdvbiBwb2ludHM9IjE3LDUgMjEsNSAyMSwyMiAxNywxOCIvPjxwb2x5Z29uIHBvaW50cz0iMTcsMCAyMSwwIDIxLDQgMTcsNCIvPjwvc3ZnPg%3D%3D" alt="nomad1331.vercel.app" /></a>
 
 </div>
